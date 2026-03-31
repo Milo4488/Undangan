@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robby & Indah Wedding</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f3ef;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* OPENING SCREEN */
+#cover {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#d6cfc7, #f5f3ef);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 10;
+    text-align: center;
+}
+
+#cover h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+}
+
+#openBtn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: #8b5e3c;
+    color: white;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+/* MAIN */
+.container {
+    padding: 30px;
+    text-align: center;
+    animation: fadeIn 2s ease;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #8b5e3c;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* GALLERY */
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- COVER -->
+<div id="cover">
+    <h2>Undangan Pernikahan</h2>
+    <h1>Robby & Indah</h1>
+    <button id="openBtn" onclick="openInvite()">Buka Undangan</button>
+</div>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3">
+</audio>
+
+<!-- CONTENT -->
+<div class="container" id="content" style="display:none;">
+    
+    <h2>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</h2>
+    <h1>Robby & Indah</h1>
+
+    <div class="card">
+        <p>Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Anda untuk hadir dalam acara pernikahan kami.</p>
+        
+        <p><b>📅 Tanggal:</b><br>3 September 2026</p>
+        <p><b>📍 Lokasi:</b><br>Ciseeng</p>
+
+        <p><i>"Dan di antara tanda-tanda kekuasaan-Nya, Dia menciptakan pasangan..."</i></p>
+
+        <a class="button" href="https://maps.google.com" target="_blank">📍 Lihat Lokasi</a>
+        <br>
+        <a class="button" href="https://wa.me/6281234567890" target="_blank">💌 RSVP via WhatsApp</a>
+    </div>
+
+    <div class="card gallery">
+        <h3>Galeri Kami</h3>
+        <img src="https://picsum.photos/400/600" />
+        <img src="https://picsum.photos/401/600" />
+    </div>
+
+    <div class="card">
+        <h3>Terima Kasih</h3>
+        <p>Merupakan suatu kehormatan bagi kami apabila Anda berkenan hadir dan memberikan doa restu.</p>
+    </div>
+
+</div>
+
+<script>
+function openInvite() {
+    document.getElementById("cover").style.display = "none";
+    document.getElementById("content").style.display = "block";
+    document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
